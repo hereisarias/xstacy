@@ -89,7 +89,7 @@ footer a{color:var(--dim)}
       <p class="lede">A bass growl synth for FL Studio. Wavetable oscillators, screaming filters, a spectral gate and a full FX rack, built for the 2012 dubstep sound and anything melodic after it.</p>
     </div>
     <div class="card" id="download">
-      <h2>Download XSTACY <span class="ver">6.0.0</span></h2>
+      <h2>Download XSTACY <span class="ver">6.0.1</span></h2>
       <a class="dl primary" id="win" href="#">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7L3 18.5zM11 12.5h10V21l-10-1.4z"/></svg>
         <div><b>Windows</b><span>VST3 + standalone, 64-bit installer (.exe)</span></div>
@@ -111,7 +111,7 @@ footer a{color:var(--dim)}
       <div class="feat"><div class="n">16</div><b>Voice polyphony</b><p>Poly, mono and legato modes with glide, sustain pedal, pitch bend and velocity.</p></div>
       <div class="feat"><div class="n">14</div><b>Filter types</b><p>Ladder, band, comb, formant, scream and phaser filters with live response curves.</p></div>
       <div class="feat"><div class="n">6</div><b>Band spectral gate</b><p>Carve rhythmic holes in a sound by frequency for gated, choppy basslines.</p></div>
-      <div class="feat"><div class="n">9</div><b>Effects</b><p>OTT, Corpus resonator, pitch, chorus, phaser, three-band delay, reverb and EQ.</p></div>
+      <div class="feat"><div class="n">10</div><b>Effects, any order</b><p>OTT, Corpus, spectral gate, pitch, chorus, phaser, flanger, delay, reverb and EQ. Drag them into the order you want.</p></div>
       <div class="feat"><div class="n">29</div><b>Factory presets</b><p>Basses, leads, plucks, keys, pads and chords to start from, plus your own.</p></div>
     </div>
   </div></section>
@@ -147,7 +147,7 @@ footer a{color:var(--dim)}
   // ---------- download links ----------
   // Set this to your GitHub "user/repo" (the repo that holds version.json and the releases).
   const REPO = "hereisarias/xstacy";
-  let VERSION = "6.0.0";
+  let VERSION = "6.0.1";
   const base = "https://github.com/" + REPO + "/releases";
   const setLinks = (v, win, mac, notes) => {
     document.querySelectorAll(".ver").forEach(e => e.textContent = v);
