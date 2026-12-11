@@ -1,7 +1,7 @@
 {
-  "version": "6.0.1",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.0.1/XSTACY_Setup_v6.0.1.exe",
-  "sha256": "fac981ede5af910dc120f0fda224336e5517d5bbce3e92cfe1e6b7d317c83f24",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.0.1/XSTACY_v6.0.1_mac.pkg",
-  "notes": "Spectral gate fix, drawable LFO shapes, reorderable FX rack with flanger, oscillator warps, cleaner comb filter."
+  "version": "6.0.3",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.0.3/XSTACY_Setup_v6.0.3.exe",
+  "sha256": "84dfa71fb3666f3eeabec16302a75c94888601d26959ebc61be0a3bc63c6a951",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.0.3/XSTACY_v6.0.3_mac.pkg",
+  "notes": "Smoother engine (no wavetable stutter), mixer re-prepare fix, new Random Amplitudes warp, stronger Smear, gate latency only when used."
 }
