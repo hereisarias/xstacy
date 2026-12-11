@@ -1,7 +1,7 @@
 {
-  "version": "6.0.3",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.0.3/XSTACY_Setup_v6.0.3.exe",
-  "sha256": "84dfa71fb3666f3eeabec16302a75c94888601d26959ebc61be0a3bc63c6a951",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.0.3/XSTACY_v6.0.3_mac.pkg",
-  "notes": "Smoother engine (no wavetable stutter), mixer re-prepare fix, new Random Amplitudes warp, stronger Smear, gate latency only when used."
+  "version": "6.2.0",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.2.0/XSTACY_Setup_v6.2.0.exe",
+  "sha256": "5ed7292865f411aa25f8c2e875c369f88014a70a60207938143e6f0a1db409d7",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.2.0/XSTACY_v6.2.0_mac.pkg",
+  "notes": "XSTACY 6.2.0 is ready."
 }
