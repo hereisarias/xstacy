@@ -1,7 +1,7 @@
 {
-  "version": "6.2.0",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.2.0/XSTACY_Setup_v6.2.0.exe",
-  "sha256": "5ed7292865f411aa25f8c2e875c369f88014a70a60207938143e6f0a1db409d7",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.2.0/XSTACY_v6.2.0_mac.pkg",
-  "notes": "XSTACY 6.2.0 is ready."
+  "version": "6.3.0",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.0/XSTACY_Setup_v6.3.0.exe",
+  "sha256": "a51c64016f0b59190ad6e55fe6776650e9245eb63f3a17a5a16fabf18bd9f172",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.0/XSTACY_v6.3.0_mac.pkg",
+  "notes": "Smoother FM + phase distortion, octave knobs, 16 new wavetables and a split master / band spectral gate."
 }
