@@ -1,7 +1,7 @@
 {
-  "version": "6.3.2",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.2/XSTACY_Setup_v6.3.2.exe",
-  "sha256": "854d130e7caf2ec2b146874e7304b70e349a205f4422a6b7b8823d7a4d51b49d",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.2/XSTACY_v6.3.2_mac.pkg",
-  "notes": "Up to 5 copies of every effect, Alt+click to duplicate, a faster FX chain list, and cleaner modulation visuals."
+  "version": "6.4.0",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.4.0/XSTACY_Setup_v6.4.0.exe",
+  "sha256": "0e75fa14c3a2db46bff9c40bdf82d9003c82e2563c8cba5418a3ebc3ca4fa7a2",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.4.0/XSTACY_v6.4.0_mac.pkg",
+  "notes": "Make your own skins: colours, background art, panels, buttons, switches and filmstrip knobs, shared as .xskin files."
 }

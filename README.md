@@ -22,6 +22,8 @@ Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/r
 - 4 LFOs with a drawable shape editor (up to 64 points, bendable curves, grid snap, shape presets),
   tempo-synced rate knob, reverse, one-shot envelope mode and rise; drag-and-drop modulation
 - Undo / redo for every change, master pitch, a display for each envelope
+- Custom skins: colours, background art, panels, buttons, switches and filmstrip knobs, shared as .xskin files
+  ([skin template](XSTACY_Skin_Template.xskin), how-to on the website)
 - 29 factory presets, 6 themes and a resizable window
 - Every control can be automated in your DAW; built-in update notifications
 

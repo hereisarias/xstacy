@@ -134,7 +134,8 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
 <nav><div class="wrap">
   <a class="logo" href="#top">XSTACY<i></i></a>
-  <ul><li><a href="#inside">Inside</a></li><li><a href="#listen">Listen</a></li><li><a href="#new">What's new</a></li><li><a href="#board">Requests</a></li><li><a href="#install">Install</a></li><li><a href="https://discord.gg/CNXX7JPUKW" target="_blank" rel="noopener">Discord</a></li><li><a href="#download">Download</a></li></ul>
+  <ul><li><a href="#inside">Inside</a></li><li><a href="#listen">Listen</a></li><li><a href="#new">What's new</a></li><li><a href="#board">Requests</a></li><li><a href="#install">Install</a>
+      <a href="#skins">Skins</a></li><li><a href="https://discord.gg/CNXX7JPUKW" target="_blank" rel="noopener">Discord</a></li><li><a href="#download">Download</a></li></ul>
 </div></nav>
 
 <main id="top">
@@ -145,7 +146,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
       <p class="lede">A free three-oscillator wavetable synth for anyone. Basses, leads, plucks, pads and keys in FL Studio or any VST3 / AU host. Just download it and play.</p>
     </div>
     <div class="card" id="download">
-      <h2>Download XSTACY <span class="ver">6.3.2</span></h2>
+      <h2>Download XSTACY <span class="ver">6.4.0</span></h2>
       <a class="dl primary" id="win" href="#">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7L3 18.5zM11 12.5h10V21l-10-1.4z"/></svg>
         <div><b>Windows</b><span>VST3 + standalone, 64-bit installer (.exe)</span></div>
@@ -191,9 +192,10 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   </div></section>
 
   <section id="new"><div class="wrap">
-    <h3>What's new in 6.3.2 + 6.3.1</h3>
+    <h3>What's new in 6.4</h3>
     <p class="sub">A quiet update built from producer feedback (thanks STVG): a third oscillator, per-oscillator filters, three new rack effects and undo for everything.</p>
     <div class="news">
+      <div class="feat"><b>6.4: make your own skins</b><ul><li>Full art skins: every colour, background and header art, panels, buttons, switches and filmstrip knobs.</li><li>Import and share them as one .xskin file. <a href="#skins">How to make one</a></li></ul></div>
       <div class="feat"><b>6.3.2: faster FX chains</b><ul><li>Up to 5 copies of every effect, Alt+click an effect to duplicate it (settings and modulation), right-click for move / remove / all on or off.</li><li>New effects go right after the selected one; the list stays compact and scrolls.</li></ul></div>
       <div class="feat"><b>6.3.2: cleaner visuals</b><ul><li>Envelope modulation rings follow the envelope only while a note plays, the rack filter shows its cutoff moving, and no more overlapping text on the oscillators.</li></ul></div>
       <div class="feat"><b>OSC C + on / off</b><ul><li>A full third wavetable oscillator with warps, PD, octave, unison and its own display.</li><li>Every oscillator has an ON switch, and wavetables cycle with the arrows next to the menu.</li></ul></div>
@@ -255,6 +257,38 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     </div>
   </div></section>
 
+  <section id="skins"><div class="wrap">
+    <style>
+      #skins pre{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:12.5px;line-height:1.55;margin:14px 0 0}
+      #skins code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+      #skins .slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:16px}
+      #skins .slots div{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:10px 12px;font-size:13px}
+      #skins .slots b{display:block;margin-bottom:3px}
+    </style>
+    <h3>Make your own skin</h3>
+    <p class="sub">Since 6.4, XSTACY can wear anything you design: colours, background art, panels, buttons, switches and filmstrip knobs. A skin is one folder (or one .xskin file to share).</p>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>Start from a template</b><p>In XSTACY open the THEME menu and choose <em>Make a new skin from this theme</em>. It creates a folder with every image and colour filled in, then opens it. Or download the <a href="https://github.com/hereisarias/xstacy/raw/main/XSTACY_Skin_Template.xskin">skin template</a> and import it.</p></div></div>
+      <div class="step"><i>2</i><div><b>Edit the art</b><p>Change the PNGs and the colours in <code>skin.json</code>, then use <em>Reload skins</em> in the THEME menu to see it. Delete any image line to keep the built-in look for that part.</p></div></div>
+      <div class="step"><i>3</i><div><b>Share it</b><p>THEME menu, <em>Share this skin</em> saves a .xskin file. Anyone can add it with <em>Import a skin</em>. Post yours in the <a href="https://discord.gg/CNXX7JPUKW" target="_blank" rel="noopener">Discord</a>.</p></div></div>
+    </div>
+    <pre><code>{
+  "name": "Neon Grid", "author": "you", "base": "Glacier", "roundness": 0.5,
+  "colours": { "accent": "#ff00aa", "accent2": "#00ffcc", "text": "#f0f0ff", "lfo1": "#ffee00" },
+  "images":  { "background": "background.png", "card": "card.png", "knob": "knob.png" },
+  "slices":  { "card": [12, 12, 12, 12] },
+  "knobArc": true
+}</code></pre>
+    <div class="slots">
+      <div><b>background / header</b>The whole window (1240 x 826, cropped to fit) and an optional strip across the top (1240 x 70).</div>
+      <div><b>card / panel</b>The panels behind each group of controls and the screens behind displays. Stretched with 9-slice borders, so corners stay sharp.</div>
+      <div><b>button / buttonOn / combo</b>Buttons off and on, and drop-down menus (9-slice).</div>
+      <div><b>toggleOn / toggleOff</b>The switches, drawn at 36 x 18 (72 x 36 is sharp on hi-res screens).</div>
+      <div><b>knob</b>A strip of square frames, top to bottom, first frame = minimum. Up to 16384 px long (128 frames of 128 px). <code>knobArc</code> adds XSTACY's value ring around it.</div>
+      <div><b>colours + base</b>Start from any built-in theme, then set bg, card, text, accent, accent2, the LFO colours and more as #rrggbb. The README in every skin lists them all.</div>
+    </div>
+  </div></section>
+
   <section><div class="wrap cta">
     <h3 style="margin:0">Free. No login. Just play.</h3>
     <a class="dl primary" href="#download"><div><b>Get XSTACY</b><span>Windows and macOS</span></div></a>
@@ -271,7 +305,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   // ---------- download links ----------
   // Set this to your GitHub "user/repo" (the repo that holds version.json and the releases).
   const REPO = "hereisarias/xstacy";
-  let VERSION = "6.3.2";
+  let VERSION = "6.4.0";
   const base = "https://github.com/" + REPO + "/releases";
   const setLinks = (v, win, mac, notes) => {
     document.querySelectorAll(".ver").forEach(e => e.textContent = v);
