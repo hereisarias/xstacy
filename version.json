@@ -1,7 +1,7 @@
 {
-  "version": "6.3.1",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.1/XSTACY_Setup_v6.3.1.exe",
-  "sha256": "e43e05149c89395eb6086dbbeaf4721d69dcf12a3e600ed04d2c00f2fa58a77c",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.1/XSTACY_v6.3.1_mac.pkg",
-  "notes": "OSC C, filters per oscillator, new Distortion / Filter / Hyper-Dimension effects, tempo-synced delay and LFO rate, and undo / redo."
+  "version": "6.3.2",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.2/XSTACY_Setup_v6.3.2.exe",
+  "sha256": "854d130e7caf2ec2b146874e7304b70e349a205f4422a6b7b8823d7a4d51b49d",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.2/XSTACY_v6.3.2_mac.pkg",
+  "notes": "Up to 5 copies of every effect, Alt+click to duplicate, a faster FX chain list, and cleaner modulation visuals."
 }

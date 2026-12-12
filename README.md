@@ -16,7 +16,7 @@ Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/r
 - Waveshaper with a drawable curve, 14 filter types (including clean, in-tune comb filters) and stacked distortion
 - Serum 2 style filter routing: each oscillator goes to Filter 1, Filter 2, both, or direct
 - 6-band spectral gate (resolution up to 4096)
-- Serum 2 style FX rack: add the effects you want and drag them into any order (the sound follows the order).
+- Serum 2 style FX rack: add the effects you want (up to 5 copies each, Alt+click duplicates) and drag them into any order (the sound follows the order).
   OTT, Corpus resonator, spectral gate, pitch shifter, chorus, phaser, flanger, 3-band delay, reverb, EQ,
   distortion, filter and Hyper / Dimension. Chorus, phaser, flanger and delay sync to tempo.
 - 4 LFOs with a drawable shape editor (up to 64 points, bendable curves, grid snap, shape presets),
