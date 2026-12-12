@@ -9,17 +9,19 @@ Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/r
 - **macOS:** `XSTACY_vX_mac.pkg` (VST3, Audio Unit, standalone app; Apple Silicon and Intel)
 
 ## Features
-- 2 stereo wavetable oscillators, 46 wavetables (growl, brostep, riddim, tearout, melodic)
+- 3 stereo wavetable oscillators with on / off switches and wavetable cycling, 76 wavetables (growl, brostep, riddim, tearout, melodic, analog, spectral)
 - Warp modes per oscillator: Bend, Sync, Mirror, Asym, Quantize, Smear, Spectral Filter, Odd/Even, and FM / AM / RM / PD between A and B
 - Up to 16 notes at once, with poly, mono and legato modes, glide, sustain pedal, pitch bend and velocity
 - Up to 64 unison voices with Serum-style detune and stacking
 - Waveshaper with a drawable curve, 14 filter types (including clean, in-tune comb filters) and stacked distortion
+- Serum 2 style filter routing: each oscillator goes to Filter 1, Filter 2, both, or direct
 - 6-band spectral gate (resolution up to 4096)
 - Serum 2 style FX rack: add the effects you want and drag them into any order (the sound follows the order).
-  OTT, Corpus resonator, spectral gate, pitch shifter, chorus, phaser, flanger, 3-band delay, reverb, EQ.
-  Chorus, phaser and flanger sync to tempo.
+  OTT, Corpus resonator, spectral gate, pitch shifter, chorus, phaser, flanger, 3-band delay, reverb, EQ,
+  distortion, filter and Hyper / Dimension. Chorus, phaser, flanger and delay sync to tempo.
 - 4 LFOs with a drawable shape editor (up to 64 points, bendable curves, grid snap, shape presets),
-  one-shot envelope mode and rise; drag-and-drop modulation
+  tempo-synced rate knob, reverse, one-shot envelope mode and rise; drag-and-drop modulation
+- Undo / redo for every change, master pitch, a display for each envelope
 - 29 factory presets, 6 themes and a resizable window
 - Every control can be automated in your DAW; built-in update notifications
 

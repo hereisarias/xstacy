@@ -1,7 +1,7 @@
 {
-  "version": "6.3.0",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.0/XSTACY_Setup_v6.3.0.exe",
-  "sha256": "a51c64016f0b59190ad6e55fe6776650e9245eb63f3a17a5a16fabf18bd9f172",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.0/XSTACY_v6.3.0_mac.pkg",
-  "notes": "Smoother FM + phase distortion, octave knobs, 16 new wavetables and a split master / band spectral gate."
+  "version": "6.3.1",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.3.1/XSTACY_Setup_v6.3.1.exe",
+  "sha256": "e43e05149c89395eb6086dbbeaf4721d69dcf12a3e600ed04d2c00f2fa58a77c",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.3.1/XSTACY_v6.3.1_mac.pkg",
+  "notes": "OSC C, filters per oscillator, new Distortion / Filter / Hyper-Dimension effects, tempo-synced delay and LFO rate, and undo / redo."
 }
