@@ -3,6 +3,8 @@
 A bass growl synth by SMR, built for the 2012 dubstep sound and anything melodic after it.
 VST3 for Windows and macOS, plus Audio Unit on Mac. Works in FL Studio, Ableton Live, Bitwig, Logic and other hosts.
 
+Website: https://smrxstacy.online
+
 ## Download
 Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/releases/latest).
 - **Windows:** `XSTACY_Setup_vX.exe` (VST3, standalone app, updater)
@@ -23,7 +25,7 @@ Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/r
   tempo-synced rate knob, reverse, one-shot envelope mode and rise; drag-and-drop modulation
 - Undo / redo for every change, master pitch, a display for each envelope
 - Custom skins: colours, background art, panels, buttons, switches and filmstrip knobs, shared as .xskin files
-  ([skin template](XSTACY_Skin_Template.xskin), how-to on the website)
+  ([skin template](XSTACY_Skin_Template.xskin), how-to on the [website](https://smrxstacy.online/#skins))
 - 29 factory presets, 6 themes and a resizable window
 - Every control can be automated in your DAW; built-in update notifications
 
