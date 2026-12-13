@@ -23,6 +23,8 @@ Get the latest installer from [Releases](https://github.com/hereisarias/xstacy/r
   distortion, filter and Hyper / Dimension. Chorus, phaser, flanger and delay sync to tempo.
 - 4 LFOs with a drawable shape editor (up to 64 points, bendable curves, grid snap, shape presets),
   tempo-synced rate knob, reverse, one-shot envelope mode and rise; drag-and-drop modulation
+- Mod wheel, aftertouch, velocity and key as modulation sources; right-click any knob to type an exact value
+- Band-limited wavetables (10 mip levels) keep high notes and FM free of aliasing
 - Undo / redo for every change, master pitch, a display for each envelope
 - Custom skins: colours, background art, panels, buttons, switches and filmstrip knobs, shared as .xskin files
   ([skin template](XSTACY_Skin_Template.xskin), how-to on the [website](https://smrxstacy.online/#skins))

@@ -1,7 +1,7 @@
 {
-  "version": "6.4.0",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.4.0/XSTACY_Setup_v6.4.0.exe",
-  "sha256": "0e75fa14c3a2db46bff9c40bdf82d9003c82e2563c8cba5418a3ebc3ca4fa7a2",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.4.0/XSTACY_v6.4.0_mac.pkg",
-  "notes": "Make your own skins: colours, background art, panels, buttons, switches and filmstrip knobs, shared as .xskin files."
+  "version": "6.4.1",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.4.1/XSTACY_Setup_v6.4.1.exe",
+  "sha256": "0703766c76d1cccd0fa55d9bb1082132062868896da4f6f454434d206f53ff16",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.4.1/XSTACY_v6.4.1_mac.pkg",
+  "notes": "Cleaner sound on high notes and FM, plus new WHEEL, PRESS, VEL and KEY modulation sources."
 }
