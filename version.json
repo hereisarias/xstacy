@@ -1,7 +1,7 @@
 {
-  "version": "6.5.1",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.5.1/XSTACY_Setup_v6.5.1.exe",
-  "sha256": "c19cee6995c038946349215d93d2105f41bbc007d7170b419737576204757fa3",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.5.1/XSTACY_v6.5.1_mac.pkg",
-  "notes": "Every new note restarts the oscillators: at RAND PHASE 0 the unison hits the same way every time."
+  "version": "6.5.2",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.5.2/XSTACY_Setup_v6.5.2.exe",
+  "sha256": "964cbfbf49e89e963b58b5363a0d60f6089556336eb33096ccce03f49f9a31ff",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.5.2/XSTACY_v6.5.2_mac.pkg",
+  "notes": "Skins can bring their own visualizer effects: montage, tracking and overload."
 }
