@@ -1,7 +1,7 @@
 {
-  "version": "6.5.0",
-  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.5.0/XSTACY_Setup_v6.5.0.exe",
-  "sha256": "0f4563918ae114a08430c4c5cd24bc5f8d7894ddc726a708e5cb332a3b0be5c4",
-  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.5.0/XSTACY_v6.5.0_mac.pkg",
-  "notes": "A cleaner layout with far fewer knobs, and two warps per oscillator with FM / PD from A, B or C."
+  "version": "6.5.1",
+  "url": "https://github.com/hereisarias/xstacy/releases/download/v6.5.1/XSTACY_Setup_v6.5.1.exe",
+  "sha256": "c19cee6995c038946349215d93d2105f41bbc007d7170b419737576204757fa3",
+  "url_mac": "https://github.com/hereisarias/xstacy/releases/download/v6.5.1/XSTACY_v6.5.1_mac.pkg",
+  "notes": "Every new note restarts the oscillators: at RAND PHASE 0 the unison hits the same way every time."
 }
